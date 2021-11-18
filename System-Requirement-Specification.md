@@ -1,4 +1,4 @@
-# 1 Introduction
+# 1. Introduction
 
 ## 1.1 Purpose
 The software that we aim to develop is an online web based application and a digital service that is aimed at delivering fitness related courses. The name of the project is The Athletic Metric will be a web based application project. Will have solutions to all fitness related problems like obesity, weight gain. This will be mainly an online course selling website.  
