@@ -6,7 +6,7 @@ Attendees: Muhtasim Rabib(MR), Sadman Kabir(SK), Fazle Rabbi (FR)
 * Python programming language is selected for the project
 * We will also be using Django as Framework
 
-# Action Coding (Coding standards)
+# Actions
 * We are using camel casing for class and function declarations. 
 * Find at least one documentation tool.
 
