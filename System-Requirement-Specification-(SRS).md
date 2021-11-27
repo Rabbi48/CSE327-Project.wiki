@@ -37,9 +37,61 @@ As this will be a video-heavy and picture-heavy website we will need to optimize
 ## 2.5 Assumptions
 We can expect that the client will have a working PC that will have connection to the internet. The PC should be competent in running the necessary programming i.e.(a web browser, internet connection and so forth) Since the application is an electronic application we expect that the client is equipped for working a PC and utilizing the web through an internet browser. we expect that the client knows English as information in the product and the names of the drugs are in English.
 
- 
+# 3. Requirements
 
-# 5. Other Nonfunctional Requirements
+##  3.1 Functional requirement
+ A. Login and Create account
+* Users can login using their username and password
+-Success- The username & password  is valid and after that the home page is loaded.
+-Failure- Display error message saying that username or password didn’t match.
+* A new user can create a new user account by giving their full name, desired username, desired password, confirm password, birth date, weight and height.
+-Success- The username is unique, the password is  matched with the confirmed password and all other  information is successfully stored in our database.
+-Failure-Display error message saying  the username already exists and or the password does not match the confirmation password.
+
+
+
+B. User information page
+
+* User can see his/her existing enrolled courses and all other related information
+
+* As a user, I want to edit existing data and add new data also
+I want to delete existing data if I want.
+Confirmation: All the information the user can see, he can also
+update them, can add new information, and if wishes delete them.
+– Normal users(trainers and clients): can add new courses, update information about the existing ones and delete the existing ones. These
+alterations can be done whenever suitable by users.
+
+
+C. Search option
+
+* Confirmation: In the search bar users can search for courses by typing which type of course they are interested in.
+
+By Name: users can search for a course by typing course name keyword.
+
+
+D. Online Courses
+
+* Users can browse through various types of courses by their respective categories and then users can select and buy from any of these courses.
+
+-Success- Upon successful payment completion users can add these new courses onto their own pool of courses 
+
+-Failure-If a user does not want to continue a course that he or she likes then he can have a 30 days money back guarantee. If he is a regular customer then the money 100% money back is guaranteed, if he is not then it is less than 100%. 
+
+E. Show cart
+* Confirmations: From the Course section users can add Course to their cart, they can manage them.
+Quantity: In the cart, the user can checkbox the courses they will buy.
+
+Remove: If the user doesn't want any of the courses they selected they can just uncheck them from the cart.
+Clear: If the user wants to remove everything in the cart they can do it by clicking the clear cart button.
+
+F. Payment procedure 
+* Confirmations: From the cart, users can confirm the order.
+
+Payment: Users will have to purchase the courses via PayPal.
+
+
+ 
+# 4. Other Nonfunctional Requirements
 ## Minimum hardware requirements:
 Processor: 1.9 gigahertz (GHz) 32bit- or 64bit dual core processor with SSE2 instruction set
 Memory: 2GB RAM
