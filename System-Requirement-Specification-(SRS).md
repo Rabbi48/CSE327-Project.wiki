@@ -42,10 +42,14 @@ We can expect that the client will have a working PC that will have connection t
 ##  3.1 Functional requirement
  A. Login and Create account
 * Users can login using their username and password
+
 -Success- The username & password  is valid and after that the home page is loaded.
+
 -Failure- Display error message saying that username or password didn’t match.
 * A new user can create a new user account by giving their full name, desired username, desired password, confirm password, birth date, weight and height.
+
 -Success- The username is unique, the password is  matched with the confirmed password and all other  information is successfully stored in our database.
+
 -Failure-Display error message saying  the username already exists and or the password does not match the confirmation password.
 
 
@@ -56,8 +60,10 @@ B. User information page
 
 * As a user, I want to edit existing data and add new data also
 I want to delete existing data if I want.
+
 Confirmation: All the information the user can see, he can also
 update them, can add new information, and if wishes delete them.
+
 – Normal users(trainers and clients): can add new courses, update information about the existing ones and delete the existing ones. These
 alterations can be done whenever suitable by users.
 
