@@ -50,7 +50,7 @@ We can expect that the client will have a working PC that will have connection t
 
 -Success- The username is unique, the password is  matched with the confirmed password and all other  information is successfully stored in our database.
 
--Failure-Display error message saying  the username already exists and or the password does not match the confirmation password.
+-Failure- Display error message saying  the username already exists and or the password does not match the confirmation password.
 
 
 
