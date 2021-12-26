@@ -5,4 +5,9 @@ Doxygen is the standard tool for generating documentation from annotated C++ sou
 [Download](https://www.doxygen.nl/download.html)
 
 # Usage guide
-[Using Sphinx](https://vhernando.github.io/doxygen-syntax-howto-document)
+[Using doxygen GUI](https://www.doxygen.nl/manual/doxywizard_usage.html)
+
+# Written information
+All the useful information about Doxygen (i.e Block Tags, Inline Tags, Examples) can be found on the website given below.
+[Document](https://vhernando.github.io/doxygen-syntax-howto-document)
+
