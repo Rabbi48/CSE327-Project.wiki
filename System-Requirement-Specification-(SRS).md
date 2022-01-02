@@ -1,18 +1,18 @@
 # 1. Introduction
 
 ## 1.1 Purpose
-The software that we aim to develop is an online web based application and a digital service that is aimed at delivering fitness related courses. The name of the project is The Athletic Metric will be a web based application project. Will have solutions to all fitness related problems like obesity, weight gain. This will be mainly an online course selling website.  
+The software that we aim to develop is an online web-based application and a digital service that is aimed at delivering fitness-related courses. The name of the project is The Athletic Metric will be a web-based application project. Will have solutions to all fitness-related problems like obesity, weight gain. This will be mainly an online course selling website.  
 
 ## 1.2 Intended Audience. 
 This document is intended to be referred to by all the members associated with this project, including all the potential stakeholders, project managers, software developers, and testers. Other departments, specifically the marketing department, may use this document to get a clearer idea of the product. People who will be responsible for hardware setups can also refer to his document.
 
 ## 1.3 Intended Use. 
-The suggestions on how to use this document effectively are described below :- 
+The suggestions on how to use this document effectively are described below:- 
 <Purpose> All potential partners are mentioned to take a gander at this part to find out about what we intend to accomplish with our product.
 <Product Scope and Overall Description> 
 The advertising/deals department might suggest this to all likely and available products and solutions available as of now on the internet see how our product compares to existing products and plan techniques to do the underlying launch.
-<User Needs and Classes> This data is fundamental to the task director, and different pioneers as this will permit them to direct which features will be utilized by whom and which highlights are a flat out necessary on our product. This will help the task directors decide the utilities of the product being made.
-<Operating environment>   This data is fundamental to the task director, and different pioneers as this will permit them to direct which features will be utilized by whom and which highlights are a flat out must in our product. This will help the task directors decide the utilitarian prerequisites of the item.
+<User Needs and Classes> This data is fundamental to the task director, and different pioneers as this will permit them to direct which features will be utilized by whom and which highlights are flat-out necessary on our product. This will help the task directors decide the utilities of the product being made.
+<Operating environment>   This data is fundamental to the task director, and different pioneers as this will permit them to direct which features will be utilized by whom and which highlights are a flat-out must in our product. This will help the task directors decide the utilitarian prerequisites of the item.
 
 ## 1.4 Product Scope. 
 This application’s primary goal is to educate the general public about fitness and also show them that changing a person’s physical appearance is not an impossible task. The main agenda of this project is done on the basis that digitalization should not be used as an excuse for idleness and obesity. Adding technology through this process will allow users who did all of this in the gym or at home. This will also give a sense of reliability and rambunctiousness to the entire process as all the information is kept in a single place. 
