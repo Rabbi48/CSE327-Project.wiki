@@ -37,6 +37,7 @@ As this will be a video-heavy and picture-heavy website we will need to optimize
 ## 2.5 Assumptions
 We can expect that the client will have a working PC that will have connection to the internet. The PC should be competent in running the necessary programming i.e.(a web browser, internet connection and so forth) Since the application is an electronic application we expect that the client is equipped for working a PC and utilizing the web through an internet browser. we expect that the client knows English as information in the product and the names of the drugs are in English.
 
+
 # 3. Requirements
 
 ##  3.1 Functional requirement
@@ -46,55 +47,48 @@ We can expect that the client will have a working PC that will have connection t
 -Success- The username & password  is valid and after that the home page is loaded.
 
 -Failure- Display error message saying that username or password didn’t match.
-* A new user can create a new user account by giving their full name, desired username, desired password, confirm password, birth date, weight and height.
 
--Success- The username is unique, the password is  matched with the confirmed password and all other  information is successfully stored in our database.
+2. As a user, I want to see relevant information about the fitness store
 
--Failure- Display error message saying  the username already exists and or the password does not match the confirmation password.
+* Confirmation : From the different sections of the application the
+user can see different information.
+-Home : Total sales, Number of fitness companies, Total
+number of fitness products , number of expired products.
+-Products : Product Name, Expiry date, Stock amount, Shelf number, Price
+-Shortage : Fitness products that are running low on stock will be listed here 
+Companies : All the information about the fitness product companies that deal with our website will be listed here
+-Employees : The user can access information about all the employees that is : (Phone number, salary, email, and address)
+-Sales : The user can access all the information about all the sales made from this web app
 
-
-
-B. User information page
-
-* User can see his/her existing enrolled courses and all other related information
-
-* As a user, I want to edit existing data and add new data also
-I want to delete existing data if I want.
-
-Confirmation: All the information the user can see, he can also
+3. As a user, I want to edit existing data and add new data also I want to delete existing data if I want. 
+* Confirmation : All the information the user can see, he can also
 update them, can add new information, and if wishes delete them.
+- Normal users: can add new fitness products, update information
+about the existing ones and delete the existing ones. These
+alterations can be done to the information of the fitness
+companies and their Representatives.
 
-– Normal users(trainers and clients): can add new courses, update information about the existing ones and delete the existing ones. These
-alterations can be done whenever suitable by users.
+4. As a user, I want to search for products present in the store.
+* Confirmation : From the products section we can add products
+to our cart and in the cart we can manage them.
+- Quantity: In the cart, we can decide the amount of a specific
+products that  we want to sell.
+- Remove: If we don't want any of the products we selected
+we can just remove them from the cart.
+_ Clear: If we want to remove everything in the cart we can do
+it by clicking a button.
 
-
-C. Search option
-
-* Confirmation: In the search bar users can search for courses by typing which type of course they are interested in.
-
-By Name: users can search for a course by typing course name keyword.
-
-
-D. Online Courses
-
-* Users can browse through various types of courses by their respective categories and then users can select and buy from any of these courses.
-
--Success- Upon successful payment completion users can add these new courses onto their own pool of courses 
-
--Failure-If a user does not want to continue a course that he or she likes then he can have a 30 days money back guarantee. If he is a regular customer then the money 100% money back is guaranteed, if he is not then it is less than 100%. 
-
-E. Show cart
-* Confirmations: From the Course section users can add Course to their cart, they can manage them.
-Quantity: In the cart, the user can checkbox the courses they will buy.
-
-Remove: If the user doesn't want any of the courses they selected they can just uncheck them from the cart.
-Clear: If the user wants to remove everything in the cart they can do it by clicking the clear cart button.
-
-F. Payment procedure 
-* Confirmations: From the cart, users can confirm the order.
-
-Payment: Users will have to purchase the courses via PayPal.
-
+5. As a user, I want to confirm my sale.
+-  Customer Detail: We have to ask the customer for their in-
+formation i.e(Name, phone number, other information)
+- Cart: After the transaction is complete the cart is cleared
+- Stock: After the transaction is complete the product stock
+gets adjusted.
+- Sales: After the transaction is complete it gets recorded in
+the sales section.
+- Order: After the transaction is complete information about
+the entire order along with which employee made the sale
+gets recorded.
 
  
 # 4. Other Nonfunctional Requirements
