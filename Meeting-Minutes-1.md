@@ -13,4 +13,4 @@ Attendees: Muhtasim Rabib(MR), Sadman Kabir(SK), Fazle Rabbi (FR)
 | Action | Allocated team members | Deadline |
 | ------ | ---------------------- | -------- |
 | Research Coding Standards | MR, FR | 19th November 2021 | 
-| Documentation tools | SK | 20th November |
+| Documentation tools | SK, ES | 20th November |
