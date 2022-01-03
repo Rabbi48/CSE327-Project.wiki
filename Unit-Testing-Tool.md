@@ -7,3 +7,7 @@ We distribute a [PHP Archive (PHAR) ](https://www.php.net/phar) that contains ev
 ## Composer
 
 You can add PHPUnit as a local, per-project, development-time dependency to your project using [Composer](https://getcomposer.org/):
+
+
+# Text Execution
+![](https://github.com/Rabbi48/CSE327-Project/blob/main/UI%20pictures/PHP_Archive_composer.PNG)
