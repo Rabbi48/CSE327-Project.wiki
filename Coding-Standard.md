@@ -22,9 +22,19 @@
 `class ThisClass {}`
 
 # Booleans
+## Boolean type variables should ideally start with “is/has/have”.
+### Example:
+`$isProductAvailable = True;`
+
+# Braces
 ## Starting braces should be placed on the same line as the statement, NOT a on new line.
 ### Example:
-`if (full) {}`
+`public static function sum(a, b) {}`
+
+# Indentation
+## Since all members are using the same environment, "Tab" should be used.
+### Example:
+`if (full) {`
 
 # Spacing
 ## Use single white spaces around operators.
