@@ -9,5 +9,16 @@ Doxygen is the standard tool for generating documentation from annotated C++ sou
 
 # Written information
 All the useful information about Doxygen (i.e Block Tags, Inline Tags, Examples) can be found on the website given below.
+
 [Document](https://vhernando.github.io/doxygen-syntax-howto-document)
+# Some Examples:
+Source Code:
+
+![](https://github.com/Rabbi48/CSE327-Project/blob/main/UI%20pictures/doc3.png)
+
+Generated HTML page-
+
+![](https://github.com/Rabbi48/CSE327-Project/blob/main/UI%20pictures/doc1.png)
+![](https://github.com/Rabbi48/CSE327-Project/blob/main/UI%20pictures/doc2.png)
+![](https://github.com/Rabbi48/CSE327-Project/blob/main/UI%20pictures/doc5.png)
 
