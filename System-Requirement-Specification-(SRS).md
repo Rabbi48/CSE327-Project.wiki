@@ -41,12 +41,10 @@ We can expect that the client will have a working PC that will have connection t
 # 3. Requirements
 
 ##  3.1 Functional requirement
- A. Login and Create account
-* Users can login using their username and password
-
--Success- The username & password  is valid and after that the home page is loaded.
-
--Failure- Display error message saying that username or password didn’t match.
+1. As a User, I want to login to the system 
+* confirmation : After providing user-ID and password 
+- success : The user is valid and the homepage is loaded 
+- failure : Displays incorrect user ID or password message and loads the login page so that the user can try again 
 
 2. As a user, I want to see relevant information about the fitness store
 
